@@ -1,0 +1,19 @@
+{
+  "ManagerType": "Plugin",
+  "Products": [
+    {
+      "ProductName": "Plugin 007",
+      "ProductDescription": "This is plugin 7",
+      "ProductVersion": "1",
+      "ProductAuthor": "admin",
+      "ProductCreatedOn": "2026-12-02T07:35:58Z",
+      "Icon": "shopping_cart",
+      "ColorClass": "orange",
+      "Tags": [
+        "Plugin",
+        "007"
+      ],
+      "Category": "Enterprise"
+    }
+  ]
+}
