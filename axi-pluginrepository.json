@@ -14,6 +14,20 @@
         "007"
       ],
       "Category": "Enterprise"
+    },
+    {
+      "ProductName": "Plugin 008",
+      "ProductDescription": "This is plugin 8",
+      "ProductVersion": "1",
+      "ProductAuthor": "admin",
+      "ProductCreatedOn": "2026-12-03T06:35:47Z",
+      "Icon": "shopping_cart",
+      "ColorClass": "orange",
+      "Tags": [
+        "Plugin",
+        "008"
+      ],
+      "Category": "Enterprise"
     }
   ]
 }
