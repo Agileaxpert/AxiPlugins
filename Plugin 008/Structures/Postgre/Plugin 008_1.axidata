@@ -1,0 +1,34 @@
+{
+  "success": true,
+  "message": "Data fetched successfully",
+  "hasData": true,
+  "hasaxidata": true,
+  "resultpayload": {
+    "axputpayloads": {
+      "ARMSessionId": "ARM-devpgbase114-580bb450-80c7-4684-b7cf-79396e3a929d",
+      "trace": true,
+      "validateonly": false,
+      "axclient_dateformat": "yyyy-MM-dd",
+      "millisecsintimestamp": true,
+      "data": [
+        {
+          "transid": "sect",
+          "action": "create",
+          "submitdata": {
+            "dc1": {
+              "row1": {
+                "pageno": "1778565934880",
+                "caption": "Axpert Inbox",
+                "AxpFilePath_hpImages": "agilespace\\\\HTMLPages\\\\images\\\\*",
+                "isacoretrans": "Yes",
+                "menuposition": "Default"
+              }
+            },
+            "dc2": {},
+            "dc3": {}
+          }
+        }
+      ]
+    }
+  }
+}
