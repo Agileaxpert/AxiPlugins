@@ -1,0 +1,7 @@
+{
+  "version1": {
+    "tstruct": "Task Status (axtas),Close Task (close),Leave Master (Leavm),Send task (send)",
+    "iview": "Missed Punch In (missedts),Leave Summary (leaverp),Travel / Reimbursement Report (travelre)"
+  },
+  "latest": "version1"
+}
