@@ -98,6 +98,20 @@
         "008"
       ],
       "Category": "Enterprise"
+    },
+    {
+      "ProductName": "Plugin 013",
+      "ProductDescription": "This is plugin13",
+      "ProductVersion": "1",
+      "ProductAuthor": "admin",
+      "ProductCreatedOn": "2026-12-11T12:48:46Z",
+      "Icon": "shopping_cart",
+      "ColorClass": "orange",
+      "Tags": [
+        "Plugin",
+        "013"
+      ],
+      "Category": "Enterprise"
     }
   ]
 }
