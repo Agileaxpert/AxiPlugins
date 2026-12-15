@@ -112,6 +112,20 @@
         "013"
       ],
       "Category": "Enterprise"
+    },
+    {
+      "ProductName": "Plugin 014",
+      "ProductDescription": "This is plugin 14",
+      "ProductVersion": "1",
+      "ProductAuthor": "admin",
+      "ProductCreatedOn": "2026-12-15T08:01:13Z",
+      "Icon": "shopping_cart",
+      "ColorClass": "orange",
+      "Tags": [
+        "Plugin",
+        "014"
+      ],
+      "Category": "Enterprise"
     }
   ]
 }
